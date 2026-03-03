@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RDTM RP — GTA RP (FA)</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <div class="brand">
+      <span class="brand__dot"></span>
+      <span class="brand__name">RDTM <span class="brand__accent">RP</span></span>
+      <span class="badge">FA</span>
+    </div>
+
+    <nav class="nav">
+      <a href="#features">Serveur</a>
+      <a href="#howto">Rejoindre</a>
+      <a href="#rules">Règlement</a>
+      <a href="#staff">Staff</a>
+      <a class="btn btn--small" href="https://discord.gg/rdtmrp" target="_blank">Discord</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero__grid">
+    <div>
+      <h1>RDTM RP</h1>
+      <p class="lead">
+        Serveur GTA RP (FA) — une ambiance sérieuse, une économie équilibrée,
+        des scènes propres, et un staff présent.
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn" href="https://discord.gg/rdtmrp" target="_blank">Rejoindre le Discord</a>
+        <a class="btn btn--ghost" href="#features">Découvrir le serveur</a>
+      </div>
+    </div>
+
+    <div class="hero__card">
+      <div class="card">
+        <div class="card__title">Connexion rapide</div>
+        <div class="mono box">cfx.re/join/XXXXXX</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <div class="footer__brand">RDTM <span>RP</span></div>
+      <div class="footer__small">© <span id="year"></span> — Tous droits réservés.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
